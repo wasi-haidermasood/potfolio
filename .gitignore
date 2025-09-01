@@ -1,2 +1,12 @@
 # Dependencies
 /node_modules
+# dependencies
+/node_modules
+
+# Next.js build
+/.next
+/out
+
+# misc
+.env.local
+*.log
